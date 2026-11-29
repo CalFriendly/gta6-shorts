@@ -13,7 +13,7 @@ permissions:
   contents: write         # create releases (history is read back from them; no commits)
 
 concurrency:
-  group: gta6-shorts
+  group: gta6-shorts-v2
   cancel-in-progress: false
 
 jobs:
